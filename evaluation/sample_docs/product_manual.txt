@@ -1,0 +1,17 @@
+Sentinel SmartHub Product Manual
+
+The Sentinel SmartHub operates on a 12-volt DC power supply.
+
+The device supports Wi-Fi 6 and Bluetooth 5.2 connectivity.
+
+The operating temperature range is 0 to 40 degrees Celsius.
+
+A factory reset can be performed by holding the reset button for 10 seconds while the device is powered on.
+
+The SmartHub can support up to 50 connected devices simultaneously.
+
+Firmware updates are downloaded automatically when automatic updates are enabled.
+
+The status indicator flashes amber when the device cannot establish an internet connection.
+
+The standard manufacturer warranty lasts two years from the original purchase date.

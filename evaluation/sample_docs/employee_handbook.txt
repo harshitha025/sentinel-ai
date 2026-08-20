@@ -1,0 +1,17 @@
+Sentinel Technologies Employee Handbook
+
+Employees receive 20 days of paid time off each calendar year.
+
+The standard work week is Monday through Friday. Core collaboration hours are 10:00 AM to 3:00 PM Central Time.
+
+Full-time employees are eligible for health insurance beginning on the first day of the month following 30 days of employment.
+
+Employees may work remotely up to three days per week with manager approval.
+
+The company provides an annual professional development allowance of $1,500 per employee.
+
+Employees must report suspected security incidents to the Information Security team within one hour of discovery.
+
+Company laptops must use full-disk encryption and multi-factor authentication.
+
+Unused paid time off does not carry over into the following calendar year.

@@ -1,0 +1,481 @@
+[
+  {
+    "question": "What is the candidate's overall score?",
+    "answer": "7.5",
+    "expected_answer": "7.5",
+    "expected_filename": "candidate_profile.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "fd3948e9-dc53-4569-ae23-09c2c72bb9c5",
+        "filename": "candidate_profile.txt",
+        "chunk_index": 0,
+        "similarity": 0.9342557787895203
+      }
+    ],
+    "latency_seconds": 8.092
+  },
+  {
+    "question": "When was the candidate born?",
+    "answer": "14/03/1998",
+    "expected_answer": "14/03/1998",
+    "expected_filename": "candidate_profile.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "fd3948e9-dc53-4569-ae23-09c2c72bb9c5",
+        "filename": "candidate_profile.txt",
+        "chunk_index": 0,
+        "similarity": 0.5645902752876282
+      }
+    ],
+    "latency_seconds": 0.69
+  },
+  {
+    "question": "What language does the candidate list as their first language?",
+    "answer": "English",
+    "expected_answer": "English",
+    "expected_filename": "candidate_profile.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "fd3948e9-dc53-4569-ae23-09c2c72bb9c5",
+        "filename": "candidate_profile.txt",
+        "chunk_index": 0,
+        "similarity": 0.7007660865783691
+      }
+    ],
+    "latency_seconds": 0.635
+  },
+  {
+    "question": "What was the candidate's listening score?",
+    "answer": "8.5",
+    "expected_answer": "8.5",
+    "expected_filename": "candidate_profile.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "fd3948e9-dc53-4569-ae23-09c2c72bb9c5",
+        "filename": "candidate_profile.txt",
+        "chunk_index": 0,
+        "similarity": 0.9776250123977661
+      }
+    ],
+    "latency_seconds": 0.666
+  },
+  {
+    "question": "What CEFR level did the candidate receive?",
+    "answer": "C1",
+    "expected_answer": "C1",
+    "expected_filename": "candidate_profile.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "fd3948e9-dc53-4569-ae23-09c2c72bb9c5",
+        "filename": "candidate_profile.txt",
+        "chunk_index": 0,
+        "similarity": 0.8939454555511475
+      }
+    ],
+    "latency_seconds": 0.731
+  },
+  {
+    "question": "How many paid vacation days do employees receive each year?",
+    "answer": "20",
+    "expected_answer": "20",
+    "expected_filename": "employee_handbook.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "cf14923e-52ae-4fe4-9740-358eef4b8c5e",
+        "filename": "employee_handbook.txt",
+        "chunk_index": 0,
+        "similarity": 0.971186637878418
+      }
+    ],
+    "latency_seconds": 0.779
+  },
+  {
+    "question": "What are the company's core collaboration hours?",
+    "answer": "10:00 AM to 3:00 PM Central Time",
+    "expected_answer": "10:00 AM to 3:00 PM Central Time",
+    "expected_filename": "employee_handbook.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "cf14923e-52ae-4fe4-9740-358eef4b8c5e",
+        "filename": "employee_handbook.txt",
+        "chunk_index": 1,
+        "similarity": 0.9998688697814941
+      }
+    ],
+    "latency_seconds": 0.655
+  },
+  {
+    "question": "When do full-time employees become eligible for health insurance?",
+    "answer": "first day of the month",
+    "expected_answer": "first day of the month following 30 days of employment",
+    "expected_filename": "employee_handbook.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": false,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "cf14923e-52ae-4fe4-9740-358eef4b8c5e",
+        "filename": "employee_handbook.txt",
+        "chunk_index": 1,
+        "similarity": 0.9998019337654114
+      }
+    ],
+    "latency_seconds": 0.673
+  },
+  {
+    "question": "How many days per week may employees work remotely?",
+    "answer": "three",
+    "expected_answer": "three days",
+    "expected_filename": "employee_handbook.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": false,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "cf14923e-52ae-4fe4-9740-358eef4b8c5e",
+        "filename": "employee_handbook.txt",
+        "chunk_index": 2,
+        "similarity": 0.9999202489852905
+      }
+    ],
+    "latency_seconds": 0.663
+  },
+  {
+    "question": "How much does the company provide annually for professional development?",
+    "answer": "$1,500",
+    "expected_answer": "$1,500",
+    "expected_filename": "employee_handbook.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "cf14923e-52ae-4fe4-9740-358eef4b8c5e",
+        "filename": "employee_handbook.txt",
+        "chunk_index": 2,
+        "similarity": 0.9997596144676208
+      }
+    ],
+    "latency_seconds": 0.675
+  },
+  {
+    "question": "How quickly must a suspected security incident be reported?",
+    "answer": "within one hour of discovery",
+    "expected_answer": "within one hour",
+    "expected_filename": "employee_handbook.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "cf14923e-52ae-4fe4-9740-358eef4b8c5e",
+        "filename": "employee_handbook.txt",
+        "chunk_index": 2,
+        "similarity": 0.9992918968200684
+      }
+    ],
+    "latency_seconds": 0.622
+  },
+  {
+    "question": "Does unused paid time off carry over to the next year?",
+    "answer": "does not carry over",
+    "expected_answer": "does not carry over",
+    "expected_filename": "employee_handbook.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "cf14923e-52ae-4fe4-9740-358eef4b8c5e",
+        "filename": "employee_handbook.txt",
+        "chunk_index": 3,
+        "similarity": 0.9992247819900513
+      }
+    ],
+    "latency_seconds": 0.607
+  },
+  {
+    "question": "What voltage does the Sentinel SmartHub use?",
+    "answer": "12-volt DC",
+    "expected_answer": "12-volt DC",
+    "expected_filename": "product_manual.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "2e217d29-7ef3-4259-ac90-7cbd7b93583c",
+        "filename": "product_manual.txt",
+        "chunk_index": 0,
+        "similarity": 0.9997894167900085
+      }
+    ],
+    "latency_seconds": 0.622
+  },
+  {
+    "question": "How many devices can the SmartHub support at the same time?",
+    "answer": "up to 50",
+    "expected_answer": "50",
+    "expected_filename": "product_manual.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "2e217d29-7ef3-4259-ac90-7cbd7b93583c",
+        "filename": "product_manual.txt",
+        "chunk_index": 1,
+        "similarity": 0.9995869994163513
+      }
+    ],
+    "latency_seconds": 0.651
+  },
+  {
+    "question": "How do I perform a factory reset on the SmartHub?",
+    "answer": "holding the reset button for 10 seconds",
+    "expected_answer": "holding the reset button for 10 seconds",
+    "expected_filename": "product_manual.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "2e217d29-7ef3-4259-ac90-7cbd7b93583c",
+        "filename": "product_manual.txt",
+        "chunk_index": 1,
+        "similarity": 0.999832034111023
+      }
+    ],
+    "latency_seconds": 0.619
+  },
+  {
+    "question": "What does a flashing amber status indicator mean?",
+    "answer": "when the device cannot establish an internet connection",
+    "expected_answer": "cannot establish an internet connection",
+    "expected_filename": "product_manual.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "2e217d29-7ef3-4259-ac90-7cbd7b93583c",
+        "filename": "product_manual.txt",
+        "chunk_index": 3,
+        "similarity": 0.9993472695350647
+      }
+    ],
+    "latency_seconds": 0.56
+  },
+  {
+    "question": "How long is the SmartHub warranty?",
+    "answer": "two years",
+    "expected_answer": "two years",
+    "expected_filename": "product_manual.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "2e217d29-7ef3-4259-ac90-7cbd7b93583c",
+        "filename": "product_manual.txt",
+        "chunk_index": 3,
+        "similarity": 0.7555582523345947
+      }
+    ],
+    "latency_seconds": 0.629
+  },
+  {
+    "question": "What is the minimum password length?",
+    "answer": "14 characters",
+    "expected_answer": "14 characters",
+    "expected_filename": "security_policy.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "b4559feb-22a3-4735-8329-803873cb5ec4",
+        "filename": "security_policy.txt",
+        "chunk_index": 0,
+        "similarity": 0.019692333415150642
+      }
+    ],
+    "latency_seconds": 0.612
+  },
+  {
+    "question": "How quickly must critical vulnerabilities be fixed?",
+    "answer": "within 48 hours of confirmation",
+    "expected_answer": "48 hours",
+    "expected_filename": "security_policy.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "b4559feb-22a3-4735-8329-803873cb5ec4",
+        "filename": "security_policy.txt",
+        "chunk_index": 0,
+        "similarity": 0.9872705936431885
+      }
+    ],
+    "latency_seconds": 0.626
+  },
+  {
+    "question": "How long are security logs retained?",
+    "answer": "365 days",
+    "expected_answer": "365 days",
+    "expected_filename": "security_policy.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "b4559feb-22a3-4735-8329-803873cb5ec4",
+        "filename": "security_policy.txt",
+        "chunk_index": 2,
+        "similarity": 0.9998989105224609
+      }
+    ],
+    "latency_seconds": 0.608
+  },
+  {
+    "question": "How frequently are production database backups performed?",
+    "answer": "every six hours",
+    "expected_answer": "every six hours",
+    "expected_filename": "security_policy.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "b4559feb-22a3-4735-8329-803873cb5ec4",
+        "filename": "security_policy.txt",
+        "chunk_index": 1,
+        "similarity": 0.9997082352638245
+      }
+    ],
+    "latency_seconds": 0.659
+  },
+  {
+    "question": "Who must approve access to production customer data?",
+    "answer": "the employee's manager and the Security team",
+    "expected_answer": "manager and the Security team",
+    "expected_filename": "security_policy.txt",
+    "retrieved": true,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 1,
+    "sources": [
+      {
+        "document_id": "b4559feb-22a3-4735-8329-803873cb5ec4",
+        "filename": "security_policy.txt",
+        "chunk_index": 2,
+        "similarity": 0.999900221824646
+      }
+    ],
+    "latency_seconds": 0.656
+  },
+  {
+    "question": "What is the employee's annual salary?",
+    "answer": "I could not find that information in the provided documents.",
+    "expected_answer": null,
+    "expected_filename": null,
+    "retrieved": false,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 0,
+    "sources": [],
+    "latency_seconds": 0.637
+  },
+  {
+    "question": "What color is the SmartHub?",
+    "answer": "I could not find that information in the provided documents.",
+    "expected_answer": null,
+    "expected_filename": null,
+    "retrieved": false,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 0,
+    "sources": [],
+    "latency_seconds": 0.587
+  },
+  {
+    "question": "Who is the CEO of Sentinel Technologies?",
+    "answer": "I could not find that information in the provided documents.",
+    "expected_answer": null,
+    "expected_filename": null,
+    "retrieved": false,
+    "retrieval_correct": true,
+    "answer_correct": true,
+    "citation_correct": true,
+    "retrieval_count": 0,
+    "sources": [],
+    "latency_seconds": 0.62
+  }
+]

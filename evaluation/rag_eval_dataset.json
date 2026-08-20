@@ -1,0 +1,152 @@
+[
+  {
+    "question": "What is the candidate's overall score?",
+    "expected_answer": "7.5",
+    "expected_filename": "candidate_profile.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "When was the candidate born?",
+    "expected_answer": "14/03/1998",
+    "expected_filename": "candidate_profile.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "What language does the candidate list as their first language?",
+    "expected_answer": "English",
+    "expected_filename": "candidate_profile.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "What was the candidate's listening score?",
+    "expected_answer": "8.5",
+    "expected_filename": "candidate_profile.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "What CEFR level did the candidate receive?",
+    "expected_answer": "C1",
+    "expected_filename": "candidate_profile.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "How many paid vacation days do employees receive each year?",
+    "expected_answer": "20",
+    "expected_filename": "employee_handbook.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "What are the company's core collaboration hours?",
+    "expected_answer": "10:00 AM to 3:00 PM Central Time",
+    "expected_filename": "employee_handbook.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "When do full-time employees become eligible for health insurance?",
+    "expected_answer": "first day of the month following 30 days of employment",
+    "expected_filename": "employee_handbook.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "How many days per week may employees work remotely?",
+    "expected_answer": "three days",
+    "expected_filename": "employee_handbook.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "How much does the company provide annually for professional development?",
+    "expected_answer": "$1,500",
+    "expected_filename": "employee_handbook.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "How quickly must a suspected security incident be reported?",
+    "expected_answer": "within one hour",
+    "expected_filename": "employee_handbook.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "Does unused paid time off carry over to the next year?",
+    "expected_answer": "does not carry over",
+    "expected_filename": "employee_handbook.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "What voltage does the Sentinel SmartHub use?",
+    "expected_answer": "12-volt DC",
+    "expected_filename": "product_manual.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "How many devices can the SmartHub support at the same time?",
+    "expected_answer": "50",
+    "expected_filename": "product_manual.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "How do I perform a factory reset on the SmartHub?",
+    "expected_answer": "holding the reset button for 10 seconds",
+    "expected_filename": "product_manual.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "What does a flashing amber status indicator mean?",
+    "expected_answer": "cannot establish an internet connection",
+    "expected_filename": "product_manual.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "How long is the SmartHub warranty?",
+    "expected_answer": "two years",
+    "expected_filename": "product_manual.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "What is the minimum password length?",
+    "expected_answer": "14 characters",
+    "expected_filename": "security_policy.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "How quickly must critical vulnerabilities be fixed?",
+    "expected_answer": "48 hours",
+    "expected_filename": "security_policy.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "How long are security logs retained?",
+    "expected_answer": "365 days",
+    "expected_filename": "security_policy.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "How frequently are production database backups performed?",
+    "expected_answer": "every six hours",
+    "expected_filename": "security_policy.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "Who must approve access to production customer data?",
+    "expected_answer": "manager and the Security team",
+    "expected_filename": "security_policy.txt",
+    "should_retrieve": true
+  },
+  {
+    "question": "What is the employee's annual salary?",
+    "expected_answer": null,
+    "expected_filename": null,
+    "should_retrieve": false
+  },
+  {
+    "question": "What color is the SmartHub?",
+    "expected_answer": null,
+    "expected_filename": null,
+    "should_retrieve": false
+  },
+  {
+    "question": "Who is the CEO of Sentinel Technologies?",
+    "expected_answer": null,
+    "expected_filename": null,
+    "should_retrieve": false
+  }
+]

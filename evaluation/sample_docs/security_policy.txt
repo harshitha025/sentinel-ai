@@ -1,0 +1,19 @@
+Sentinel Technologies Information Security Policy
+
+Passwords must contain at least 14 characters.
+
+Multi-factor authentication is mandatory for access to production systems.
+
+Critical security vulnerabilities must be remediated within 48 hours of confirmation.
+
+High-severity vulnerabilities must be remediated within seven calendar days.
+
+Production database backups are performed every six hours.
+
+Backups are retained for 90 days.
+
+Access to production customer data requires approval from both the employee's manager and the Security team.
+
+Security logs must be retained for a minimum of 365 days.
+
+Production credentials must never be stored directly in source code repositories.
